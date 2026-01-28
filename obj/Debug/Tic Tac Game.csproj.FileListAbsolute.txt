@@ -1,0 +1,11 @@
+C:\Users\PC\Desktop\$\Tic Tac Game\bin\Debug\Tic Tac Game.exe.config
+C:\Users\PC\Desktop\$\Tic Tac Game\bin\Debug\Tic Tac Game.exe
+C:\Users\PC\Desktop\$\Tic Tac Game\bin\Debug\Tic Tac Game.pdb
+C:\Users\PC\Desktop\$\Tic Tac Game\obj\Debug\Tic Tac Game.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\$\Tic Tac Game\obj\Debug\Tic_Tac_Game.Form1.resources
+C:\Users\PC\Desktop\$\Tic Tac Game\obj\Debug\Tic_Tac_Game.Properties.Resources.resources
+C:\Users\PC\Desktop\$\Tic Tac Game\obj\Debug\Tic Tac Game.csproj.GenerateResource.cache
+C:\Users\PC\Desktop\$\Tic Tac Game\obj\Debug\Tic Tac Game.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\$\Tic Tac Game\obj\Debug\Tic Tac Game.exe
+C:\Users\PC\Desktop\$\Tic Tac Game\obj\Debug\Tic Tac Game.pdb
+C:\Users\PC\Desktop\$\Tic Tac Game\obj\Debug\Tic Tac Game.exe.config
